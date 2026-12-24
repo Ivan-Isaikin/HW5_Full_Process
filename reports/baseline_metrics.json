@@ -1,0 +1,62 @@
+{
+  "mode": "baseline",
+  "dataset": {
+    "n_samples": 5000,
+    "n_features": 8,
+    "n_informative": 5,
+    "n_redundant": 2,
+    "n_repeated": 0,
+    "n_classes": 2,
+    "class_sep": 1.0,
+    "weights": [
+      0.7,
+      0.3
+    ],
+    "random_state": 42,
+    "test_size": 0.2
+  },
+  "model": {
+    "n_estimators": 200,
+    "max_depth": 12,
+    "class_weight": "balanced",
+    "random_state": 42,
+    "n_jobs": -1
+  },
+  "features": [
+    "feature_1",
+    "feature_2",
+    "feature_3",
+    "feature_4",
+    "feature_5",
+    "feature_6",
+    "feature_7",
+    "feature_8"
+  ],
+  "target": "target",
+  "n_train": 4000,
+  "n_test": 1000,
+  "train_pos_rate": 0.303,
+  "test_pos_rate": 0.303,
+  "feature_importance": {
+    "feature_1": 0.12307074149761298,
+    "feature_2": 0.20775961655364092,
+    "feature_3": 0.07096857493702663,
+    "feature_4": 0.13624568418042995,
+    "feature_5": 0.20708895932153407,
+    "feature_6": 0.10415621654557525,
+    "feature_7": 0.026713955261167713,
+    "feature_8": 0.12399625170301262
+  },
+  "metrics": {
+    "accuracy": 0.939,
+    "precision": 0.8829113924050633,
+    "recall": 0.9207920792079208,
+    "f1_score": 0.901453957996769
+  },
+  "artifacts": {
+    "model": "models\\baseline_model.joblib",
+    "train_data": "data\\reference\\reference_data.csv",
+    "original_test_data": "data\\current\\current_data_original.csv"
+  },
+  "generated_at": "2026-12-24T18:51:05.011381+00:00"
+}

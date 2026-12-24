@@ -1,0 +1,29 @@
+{
+  "mode": "retrain",
+  "input_data": "data\\current\\current_data.csv",
+  "n_samples": 1000,
+  "n_train": 800,
+  "n_test": 200,
+  "train_pos_rate": 0.3025,
+  "test_pos_rate": 0.305,
+  "model": {
+    "n_estimators": 200,
+    "max_depth": 12,
+    "class_weight": "balanced",
+    "random_state": 42,
+    "n_jobs": -1
+  },
+  "metrics": {
+    "accuracy": 0.925,
+    "precision": 0.9107142857142857,
+    "recall": 0.8360655737704918,
+    "f1_score": 0.8717948717948718
+  },
+  "baseline_metrics_file": "reports\\baseline_metrics.json",
+  "artifacts": {
+    "model": "models\\retrained_model.joblib",
+    "retrained_test_data": "data\\retrain\\retrained_test_data.csv",
+    "original_test_data_untouched": "data\\current\\current_data_original.csv"
+  },
+  "generated_at": "2026-12-24T18:51:33.676517+00:00"
+}
